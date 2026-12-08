@@ -426,6 +426,11 @@
   - [**ICCV2025**](https://arxiv.org/abs/2503.16430)
   - 2025
 
+- **VTBench: Evaluating Visual Tokenizers for Autoregressive Image Generation**
+  - Lin, H., Geng, T., Xu, Z. et al.
+  - [**AACL-IJCNLP 2026**](https://arxiv.org/abs/2505.13439)
+  - 2026
+
 
 
 
